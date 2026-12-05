@@ -4,7 +4,7 @@
 
 # ML & Algorithms Lab
 
-English study notes, interactive demonstrations, and practice questions covering machine learning and algorithms. Created and maintained by **[Seyed Amir Asef Agah](https://github.com/AmirAsefAgah)**.
+Study notes, interactive demonstrations, and practice questions covering machine learning and algorithms.
 
 [Website](https://AmirAsefAgah.github.io/ml-algorithms-lab/) · [Interactive demonstrations](https://AmirAsefAgah.github.io/ml-algorithms-lab/#/lab) · [Past questions](https://AmirAsefAgah.github.io/ml-algorithms-lab/#/q)
 
@@ -14,7 +14,7 @@ English study notes, interactive demonstrations, and practice questions covering
 | :--- | :--- | :--- |
 | Lessons with equations, examples, glossary entries, and linked videos. | Parameter controls and step-by-step illustrations of machine learning methods and algorithms. | Flashcards, lesson self-checks, personal notes, and saved progress. |
 
-The question bank includes **Iranian PhD exam past questions**, presented in English with worked answer guides and links to related lessons.
+The question bank includes **Iranian PhD exam past questions**, with answer guides and links to related lessons.
 
 ## Curriculum
 
@@ -54,7 +54,7 @@ The app is a static website with no build step or package installation required.
 python -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in a modern browser. The published version is hosted with GitHub Pages.
+Open [http://localhost:8000](http://localhost:8000) in a browser. The published version is hosted with GitHub Pages.
 
 ## Progress and privacy
 
@@ -73,10 +73,6 @@ assets/vendor/      Bundled third-party dependencies and notices
 data/               Curriculum, lessons, questions, and video references
 ```
 
-## Author and notices
-
-**Seyed Amir Asef Agah** is the sole author and maintainer of this project.
+## Notices
 
 Mathematical rendering uses [KaTeX](https://katex.org/). Its MIT license and copyright notice are preserved in [assets/vendor/katex/LICENSE.txt](assets/vendor/katex/LICENSE.txt). External exam material, linked resources, and third-party dependencies retain their respective rights and notices.
-
-© Seyed Amir Asef Agah. No project-wide reuse license is granted by this repository.
