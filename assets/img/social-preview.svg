@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">ML &amp; Algorithms Lab</title>
+  <desc id="desc">Machine Learning and Algorithms. Study notes, interactive demonstrations, and practice questions by Seyed Amir Asef Agah, illustrated with a gradient descent path on a contour landscape.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#345968" stroke-width="0.65"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel"><rect x="706" y="65" width="510" height="500" rx="20"/></clipPath>
+  </defs>
+  <rect width="1280" height="640" rx="18" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1280" height="7" fill="#087e88"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="58" width="49" height="49" rx="13" fill="#113c4a"/>
+    <text x="88.5" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="35" fill="#9cf3d9">∇</text>
+    <text x="132" y="88" font-size="25" font-weight="700" fill="#142c3b">ML &amp; Algorithms Lab</text>
+    <text x="67" y="165" font-size="13" letter-spacing="2" font-weight="700" fill="#087e88">COMPUTATIONAL LEARNING RESOURCES</text>
+    <text x="62" y="259" font-size="59" letter-spacing="-2" font-weight="600" fill="#142c3b">Machine Learning</text>
+    <text x="62" y="333" font-size="59" letter-spacing="-2" font-weight="600" fill="#142c3b">&amp; Algorithms</text>
+    <text x="66" y="402" font-size="20" fill="#536b7a">Study notes · Interactive demonstrations</text>
+    <text x="66" y="432" font-size="20" fill="#536b7a">Practice questions</text>
+    <text x="66" y="579" font-size="14" fill="#536b7a">BY SEYED AMIR ASEF AGAH</text>
+  </g>
+  <g clip-path="url(#panel)">
+    <rect x="706" y="65" width="510" height="500" fill="#102f3a"/>
+    <rect x="706" y="65" width="510" height="500" fill="url(#grid)"/>
+    <ellipse cx="971" cy="317" rx="276" ry="236" fill="url(#glow)"/>
+    <g transform="translate(972 316) rotate(-26)" fill="none" stroke="#4acbb2" stroke-width="1.4">
+      <ellipse rx="252" ry="172" opacity="0.23"/>
+      <ellipse rx="211" ry="143" opacity="0.36"/>
+      <ellipse rx="169" ry="113" opacity="0.49"/>
+      <ellipse rx="129" ry="84" opacity="0.62"/>
+      <ellipse rx="88" ry="56" opacity="0.77"/>
+      <ellipse rx="47" ry="29" opacity="0.95"/>
+    </g>
+    <path d="M776 180L833 196L862 265L921 266L945 305L968 314" fill="none" stroke="#ffad87" stroke-width="3"/>
+    <g fill="#ffad87">
+      <circle cx="776" cy="180" r="5"/><circle cx="833" cy="196" r="5"/><circle cx="862" cy="265" r="5"/><circle cx="921" cy="266" r="5"/><circle cx="945" cy="305" r="5"/>
+    </g>
+    <circle cx="972" cy="316" r="7" fill="#c6fff0"/>
+    <circle cx="972" cy="316" r="15" fill="none" stroke="#c6fff0" opacity="0.45"/>
+    <g font-family="Consolas, monospace" fill="#b8d6da">
+      <text x="738" y="110" font-size="13" letter-spacing="1.8">OPTIMIZATION / LOSS LANDSCAPE</text>
+      <text x="748" y="162" font-size="19" fill="#ffbd9f">θ₀</text>
+      <text x="996" y="308" font-size="19">θ*</text>
+      <text x="738" y="523" font-size="19">θₜ₊₁ = θₜ − η ∇ℒ(θₜ)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML &amp; Algorithms Lab | Seyed Amir Asef Agah</title>
+<meta name="description" content="English study materials for machine learning and algorithms, with interactive demonstrations, flashcards and Iranian PhD exam past questions. By Seyed Amir Asef Agah.">
+<meta name="author" content="Seyed Amir Asef Agah">
+<meta property="og:title" content="ML &amp; Algorithms Lab">
+<meta property="og:description" content="Study notes, interactive demonstrations, and practice questions for machine learning and algorithms.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#102f3a">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/lab.css">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css'">
+<script>
+/* load-failure tracking and early theme (prevents a flash of the wrong theme) */
+window.__aimFail = [];
+function aimKatexCdn() {
+  if (window.__aimKatexCdn) return;
+  window.__aimKatexCdn = true;
+  var a = document.createElement("script");
+  a.src = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js";
+  a.onload = function () {
+    var b = document.createElement("script");
+    b.src = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js";
+    b.onload = function () { window.AIM && AIM.onKatex(); };
+    document.head.appendChild(b);
+  };
+  document.head.appendChild(a);
+}
+function aimFail(el) { window.__aimFail.push(el.getAttribute("src") || el.getAttribute("href") || "?"); }
+window.addEventListener("error", function (e) {
+  if (e && e.filename && /\.js(\?|$)/.test(e.filename) && !/katex/.test(e.filename)) {
+    window.__aimFail.push(e.filename.replace(/^.*?\/(assets|data)\//, "$1/") + " (error: " + e.message + ")");
+  }
+});
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("aim.v1.settings") || "{}");
+    var t = s.theme === "light" || s.theme === "dark" ? s.theme : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    if (s.fontScale) document.documentElement.style.setProperty("--font-scale", String(s.fontScale));
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<a class="sr-only skip-link" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to main content</a>
+<div id="app" class="app">
+  <noscript><p style="padding:20px">This course needs JavaScript. Please enable it and reload.</p></noscript>
+  <main id="main" class="main" tabindex="-1"><p style="padding:20px;color:#5a6374">Loading the course…</p></main>
+</div>
+<script src="assets/js/core.js" onerror="aimFail(this)"></script>
+<script src="assets/js/ui.js" onerror="aimFail(this)"></script>
+<script src="assets/js/quiz.js" onerror="aimFail(this)"></script>
+<script src="assets/js/flashcards.js" onerror="aimFail(this)"></script>
+<script src="assets/js/exam.js" onerror="aimFail(this)"></script>
+<script src="assets/js/plan.js" onerror="aimFail(this)"></script>
+<script src="assets/js/search.js" onerror="aimFail(this)"></script>
+
+<script src="assets/js/widgets/bayes-test.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/confusion-matrix.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/roc-explorer.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/calibration.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/decision-curve.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/gradient-descent.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/fit-overfit.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/logistic.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/knn.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/decision-tree.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/kmeans.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/pca.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/cross-validation.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/km-survival.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/ci-simulator.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/activations.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/neuron.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/nn-playground.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/backprop-steps.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/convolution.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/cnn-pipeline.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/seg-metrics.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/tokenizer.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/embeddings.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/attention.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/llm-sampling.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/xai-contrib.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/saliency.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/fairness.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/dataset-shift.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/federated.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/search-algorithms.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/rl-gridworld.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/stack-queue.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/complexity-growth.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/recursion-tree.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/sorting.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/bst-avl.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/heap.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/graph-algos.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/hashing.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/dp-table.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/linked-list.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/minimax.js" onerror="aimFail(this)"></script>
+<script src="assets/js/widgets/eeg-spectrum.js" onerror="aimFail(this)"></script>
+
+<!-- Learning library -->
+<script src="data/course.js" onerror="aimFail(this)"></script>
+<script src="data/videos.js" onerror="aimFail(this)"></script>
+<script src="data/questions.js" onerror="aimFail(this)"></script>
+
+<script src="data/modules/m00.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m01.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m02.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m03.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m04.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m05.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m06.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m07.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m08.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m09.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m10.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m11.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m12.js" onerror="aimFail(this)"></script>
+<script src="data/modules/m13.js" onerror="aimFail(this)"></script>
+
+<!-- KaTeX 0.16.11 (MIT): a local copy so formulas render offline; falls back to the CDN if the copy is missing -->
+<script src="assets/js/lab.js"></script>
+<script src="assets/vendor/katex/katex.min.js" onerror="aimKatexCdn()"></script>
+<script src="assets/vendor/katex/auto-render.min.js" onerror="aimKatexCdn()"></script>
+<script>
+if (window.AIM && AIM.boot) AIM.boot();
+else document.getElementById("main").innerHTML = '<p style="padding:20px">The course could not start: assets/js/core.js did not load. Check that the course folder is complete.</p>';
+</script>
+</body>
+</html>

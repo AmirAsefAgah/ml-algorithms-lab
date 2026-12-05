@@ -1,0 +1,21 @@
+# Local development and editor state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary output and caches
+__pycache__/
+*.py[cod]
+*.log
+node_modules/
+.cache/
+work/
+test-results/
+playwright-report/
+
+# Local secrets
+.env
+.env.*
+!.env.example
